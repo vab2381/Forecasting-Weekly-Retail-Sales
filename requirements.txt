@@ -1,0 +1,9 @@
+pandas==2.3.3
+numpy==2.4.1
+matplotlib==3.10.8
+seaborn==0.13.2
+scikit-learn==1.8.0
+catboost==1.2.10
+psycopg2-binary==2.9.12
+boto3==1.43.14
+python-dotenv==1.2.2
